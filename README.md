@@ -33,3 +33,7 @@ Writes the picture to `/output/entry.png` (1024x1024 PNG, under
   falling flakes (the peril), the tiny harness hamster hauling the
   rope against its mug anchor (the rescue), and the big dog's open
   mouth waiting below (the stakes).
+- Revision (2026-12-27, editor pass): entrypoint rewritten with
+  pathlib plus an explicit PNG validation step and re-run locally;
+  output verified byte-identical to entry.png. The picture and its
+  wordless three-beat composition are unchanged.
