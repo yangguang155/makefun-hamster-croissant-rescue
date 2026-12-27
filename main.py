@@ -18,6 +18,8 @@ EXPECTED_SIZE = (1024, 1024)
 
 
 def validate_png(path: Path) -> None:
+    # Revision check: signature, dimensions and size gate the copy,
+    # so a corrupt or oversized picture can never be delivered.
     head = path.read_bytes()[:24]
     if len(head) < 24 or head[:8] != b"\x89PNG\r\n\x1a\n":
         raise SystemExit("entry.png is not a PNG")

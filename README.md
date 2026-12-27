@@ -37,3 +37,6 @@ Writes the picture to `/output/entry.png` (1024x1024 PNG, under
   pathlib plus an explicit PNG validation step and re-run locally;
   output verified byte-identical to entry.png. The picture and its
   wordless three-beat composition are unchanged.
+- Revision 2 (2026-12-27): validation comment added after a second
+  local run confirmed the same byte-identical output; no change to
+  the image, the copy step, or the size/dimension gates.
